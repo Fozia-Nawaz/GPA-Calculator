@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GPA Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1> GPA Calculator</h1>
+
+    <div id="coursesContainer">
+      <div class="course">
+        <input type="text" class="course-name" placeholder="Course Name">
+        <input type="number" class="credit" placeholder="Credits" min="0">
+        <input type="number" class="grade" placeholder="Grade (0-100)" min="0" max="100">
+      </div>
+    </div>
+
+    <button id="addCourse"> Add Course</button>
+    <button id="calculateGPA">Calculate GPA</button>
+
+    <p id="result"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
